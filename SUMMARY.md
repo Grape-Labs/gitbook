@@ -60,6 +60,7 @@
   * [Getting Started & Fetching Data from the GSPL](gspl/getting-started-and-fetching-data-from-the-gspl.md)
   * [Composing with the GSPL](gspl/composing-with-the-gspl.md)
 * [Grape Standard — Web3 Building Guidelines](builders/web3-building-guidelines.md)
+  * [Wallet, Token & Metadata Guidelines](builders/asset-and-metadata-handling.md)
 * [Grape Verification - legacy](grape-verification-1.md)
 * [Grape Marketplace / Identity](grape-marketplace-identity.md)
 * [Join the Grape DAO](join-the-grape-dao.md)

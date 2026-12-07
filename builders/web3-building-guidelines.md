@@ -71,6 +71,14 @@ Treat token/NFT metadata, artwork, profile content and claim URLs as untrusted. 
 
 An unavailable RPC result is not a zero balance. An RPC failure is not proof an account was deleted. Identify the affected account or record and offer an appropriate retry or correction. Removing an item from a local view must never be confused with deleting its on-chain record. Require explicit confirmation for destructive or privileged actions. Never require users to bypass certificate validation or antivirus protections as a normal access step.
 
+## Untrusted tokens, NFTs and metadata
+
+Discovering an asset is not permission to load every linked resource or perform a wallet action. Separate on-chain account validation, metadata fetching, media rendering and transaction authorization. Treat supplied names, descriptions, logos, URIs and claim instructions as untrusted even when they came through an indexer or familiar gateway.
+
+Use a bounded fetch/parse/render pipeline, constrain redirects and server fetch destinations, render text inertly, and isolate any active media from wallet-connected UI. Keep unknown assets inspectable without automatically treating them as trusted identities, balances or valuations. Do not auto-open claim links or request cleanup/burn signatures simply because an asset arrived. Ordinary passive assets and images do not themselves authorize spending; the risk boundaries must be explained accurately.
+
+See [Wallet, Token & Metadata Guidelines](asset-and-metadata-handling.md) for the detailed controls, privacy considerations, supported-token-extension checks and hostile-input test matrix.
+
 ## Choose only the Grape tools you need
 
 | Capability | Product documentation | Example integration concern |
