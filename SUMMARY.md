@@ -59,7 +59,7 @@
   * [GSPL Entry & Metadata Standard](gspl/gspl-entry-and-metadata-standard.md)
   * [Getting Started & Fetching Data from the GSPL](gspl/getting-started-and-fetching-data-from-the-gspl.md)
   * [Composing with the GSPL](gspl/composing-with-the-gspl.md)
-* [Building safely with Grape](builders/building-safely-with-grape.md)
+* [Web3 Building Guidelines](builders/web3-building-guidelines.md)
 * [Grape Verification - legacy](grape-verification-1.md)
 * [Grape Marketplace / Identity](grape-marketplace-identity.md)
 * [Join the Grape DAO](join-the-grape-dao.md)

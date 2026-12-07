@@ -2,7 +2,7 @@
 description: Practical wallet, privacy and integration guidelines for builders using Grape tools on Solana.
 ---
 
-# Building safely with Grape
+# Web3 Building Guidelines
 
 Connecting identifies a wallet. Signing a login message proves ownership. Verified on-chain records establish eligibility. Signing a transaction authorizes specific instructions. Keep these steps separate in code and in the user interface.
 
